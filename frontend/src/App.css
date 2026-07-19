@@ -1,0 +1,250 @@
+body {
+  font-family: Arial,Helvetica, sans-serif;
+  background-color: #eef7ff;
+}
+
+.app {
+  width: 95%;
+  margin: 20px auto;
+  padding-bottom: 30px;
+}
+
+.app h1 {
+  background: linear-gradient(90deg, #0d6efd, #20c997);
+  color: white;
+  border-radius: 10px;
+  padding: 15px;
+  text-align: center;
+}
+
+h1 {
+  text-align: center;
+  color: #2c3e50;
+  margin-bottom: 30px;
+}
+
+.app-title {
+  display: flex;
+  padding: 12px 20px;
+  gap: 15px;
+  border-radius: 10px;
+  justify-content: center;
+  align-items: center;
+  gap: 15px;
+  color: white;
+  margin-bottom: 20px;
+}
+
+.title-icon {
+  font-size: 36px;
+  color: white;
+}
+
+.app-title h1 {
+  font-size: 32px;
+}
+
+.main-container {
+  display: flex;
+  gap: 20px;
+  align-items: flex-start;
+}
+
+.form-container{
+  flex: 1;
+}
+
+.table-container{
+  max-height: 650px;
+  flex: 2;
+  overflow-x: auto;
+}
+
+.form-container,.table-container {
+  background: white;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0px 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+.search-container {
+  margin-bottom: 15px;
+}
+
+.button-container {
+  display: flex;
+  gap: 10px;
+  margin-top: 15px;
+}
+
+.button-container button {
+  flex: 1;
+  /* padding: 10px;
+  font-size: 16px;
+  cursor: pointer; */
+}
+
+.no-data {
+  text-align: center;
+  color: #666;
+  font-style: italic;
+  padding: 20px;
+}
+
+.search-input {
+  width: 300px;
+  max-width: 100%;
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  font-size: 16px;
+  margin-bottom: 10px;
+}
+
+h2 {
+  color: #34495e;
+  margin-bottom: 20px;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 15px;
+}
+
+.form-group label{
+  font-weight: bold;
+  margin-bottom: 5px;
+}
+
+.form-group input, .form-group select, .form-group textarea {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  box-sizing: border-box;
+}
+
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus,
+.search-input:focus{
+    outline: none;
+    border-color: #0d6efd;
+    box-shadow: 0 0 5px rgba(13,110,253,.4);
+}
+
+button {
+  padding: 12px;
+  background-color: #0d6efd;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  font-size: 16px;
+  cursor: pointer;
+  margin-top: 10px;
+  transition: 0.3s;
+}
+
+button:hover {
+  background-color: #0b5ed7;
+  transition: 0.3s;
+}
+
+.patient-table {
+  width: 100%;
+  border-collapse: collapse;
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.patient-table tbody tr:hover {
+  background-color: #eef5ff;
+}
+
+.patient-table tbody tr:nth-child(even){
+  background:#f5f5f5;
+}
+
+.patient-table th, .patient-table td {
+  border: 1px solid #ddd;
+  padding: 10px;
+  text-align: left;
+}
+
+.patient-table th {
+  background: #0d6efd;
+  color: white;
+}
+
+.action-btn {
+  width: 70px;
+  padding: 6px 10px;
+  margin: 2px;
+  border: none;
+  border-radius: 5px;
+  font-size: 13px;
+  cursor: pointer;
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  height: 32px;
+  box-sizing: border-box;
+}
+
+.edit-btn {
+  background-color: #198754;
+  color: white;
+}
+
+.edit-btn:hover {
+ background-color: #157347;
+}
+
+.delete-btn {
+  background-color: #dc3545;
+  color: white;
+}
+.delete-btn:hover {
+  background: #bb2d3b;  
+}
+
+.error {
+  color: red;
+  font-size: 14px;
+  margin-top: 5px;
+}
+
+.pagination {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+  margin-top: 20px;
+}
+
+.pagination button {
+  background-color: #0d6efd;
+  color: white;
+  border: none;
+  padding: 8px 14px;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 14px;
+  transition: 0.3s ease;
+}
+
+.pagination button:hover:not(:disabled) {
+  background-color: #0b5ed7;
+}
+
+.pagination button:disabled {
+  background-color: #bdbdbd;
+  cursor: not-allowed;
+}
+
+.pagination .active-page {
+  background-color: #198754;
+  font-weight: bold;
+  transform: scale(1.05);
+}
